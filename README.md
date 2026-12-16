@@ -3,7 +3,7 @@
 **Terrain Mapping, NH-48 Drainage Screening, Rainfall Reconstruction and Surface-Flow Modelling**
 
 *MIR Lab | Project Course — Indian Institute of Technology Gandhinagar*  
-**Submitted by:** Nidhi Ramteke (24110221) & Sayeed Ibrahim (24110320)
+**Author:** Nidhi Ramteke (24110221)
 
 ---
 
@@ -49,9 +49,8 @@ pip install -r requirements.txt
 
 ---
 
-## Data Attribution & Upstream Reference
+## Data Attribution
 
-- **Joint DEM Compilation Reference:** [`Sayeed-06/gurrugram_dem_data`](https://github.com/Sayeed-06/gurrugram_dem_data)
 - **SRTM GL1:** NASA/USGS via OpenTopography.
 - **ALOS World 3D-30m (AW3D30):** JAXA.
 - **Copernicus GLO-30:** Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA.
